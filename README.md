@@ -31,10 +31,10 @@ A **guarded MCP server** that gives AI agents (Claude Code, Cursor, custom agent
 
 ## 🛠️ Stack
 
-**AI / LLM:** MCP · tool calling · RAG · embeddings · ChromaDB · LLM evals (LLM-as-judge, golden sets) · Claude & OpenAI APIs
-**Engineering:** Python · SQL · pytest · GitHub Actions · Docker · Git
-**Data:** DuckDB · Trino/Presto (Treasure Data) · BigQuery · Snowflake · dbt · pandas
-**ML & stats:** scikit-learn · statsmodels · causal inference (Difference-in-Differences) · PU learning · A/B testing · probability calibration
+- **AI / LLM:** MCP · tool calling · RAG · embeddings · ChromaDB · LLM evals (LLM-as-judge, golden sets) · Claude & OpenAI APIs
+- **Engineering:** Python · SQL · pytest · GitHub Actions · Docker · Git
+- **Data:** DuckDB · Trino/Presto (Treasure Data) · BigQuery · Snowflake · dbt · pandas
+- **ML & stats:** scikit-learn · statsmodels · causal inference (Difference-in-Differences) · PU learning · A/B testing · probability calibration
 
 ---
 
